@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'robotto', sans-serif;
+}
+
+header {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 16px;
+}
+
+header h1 {
+    font-family: 'bungee', sans-serif;
+}
+
+.head-content {
+    width: 50%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.head-content ul li {
+    display: inline;
+    text-decoration: none;
+    margin-left: 8px;
+}
+
+.head-content a {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.head-content a:hover {
+    color: #f5ecec;
+}
+
+.conteudo-principal {
+    margin: auto;
+    max-width: 1024px;
+    margin-top: 1rem;
+}
+
+.sobre-nós {
+    display: flex;
+    margin-bottom: 1rem;
+}
+
+.sobre-nós p {
+    margin-top: 8px;
+}
+
+.sobre-nós img {
+    width: 100%;
+    margin-right: 1rem;
+}
+
+.section-product ul {
+    margin-top: 16px;
+}
+
+.list-product {
+    display: grid;
+    grid-template-columns: repeat(4, 24.75%);
+    column-gap: 1%;
+}
+
+.list-product li {
+    list-style: none;
+}
+
+.list-product img {
+    width: 100%;
+}
+
+.list-product button {
+    width: 100%;
+    padding: 8px;
+    background-color: #0047AB;
+    color: #ffffff;
+    border: none;
+}
+
+.list-product button:hover {
+    background-color: #0251c0;
+    cursor: pointer;
+}
+
+@media screen and (min-width: 641px) and (max-width: 1023px) {
+    
+    .conteudo-principal {
+        max-width: 90%;
+        margin: auto;
+    }
+
+    .sobre-nós {
+    display: block;
+}
+
+    .sobre-nós img {
+        margin-top: 1rem;
+    }
+
+    .list-product {
+        display: grid;
+        grid-template-columns: repeat(2, 45.5%);
+        column-gap: 1%;
+    }
+
+    .list-product li {
+        margin-bottom: 1rem;
+    }
+
+}
+
+@media screen and (max-width: 640px) {
+    .conteudo-principal {
+        max-width: 90%;
+        margin: auto;
+    }
+
+    .sobre-nós {
+    display: block;
+}
+
+    .sobre-nós img {
+        margin-top: 1rem;
+    }
+
+        .list-product {
+        display: block;
+    }
+
+    .list-product li {
+        margin-bottom: 1rem;
+    }
+}
